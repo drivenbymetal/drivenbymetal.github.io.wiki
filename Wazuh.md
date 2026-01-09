@@ -37,8 +37,18 @@ The initial run might take some time as it downloads and processes the [vulnerab
 DOWNLOAD_CONTENT=y ./install.sh
 ```
 4. When the script asks what kind of installation you want, type `manager` to install the Wazuh manager:
-5. The installer asks if you want to start Wazuh at the end of the installation. If you choose not to, you can start it later with:
+```
+1- What kind of installation do you want (manager, agent, local, hybrid, or help)? manager
+```
+> During the installation, users can decide the installation path. Execute the ./install.sh script and select the language, set the installation mode to manager, then set the installation path (Choose where to install Wazuh [/var/ossec]). The default installation path is /var/ossec. A commonly used custom path is /opt.
 
+> **Warning** Be extremely careful not to select a critical installation directory if you choose a different path than the default. If the directory already exists, the installer will ask to delete the directory or proceed by installing Wazuh inside it.
+5. The installer asks if you want to start Wazuh at the end of the installation. If you choose not to, you can start it later with:
+```
+systemctl start wazuh-manager
+```
+## Installing other Wazuh components
+Once the Wazuh manager is installed from source, you can install the Wazuh indexer, Filebeat, and the Wazuh dashboard by following the [Installation guide](https://documentation.wazuh.com/current/installation-guide/index.html). The Wazuh indexer and dashboard are excluded from the installation from sources procedure, as they rely on pre-built packages.
 
 [documentation](https://documentation.wazuh.com/current/getting-started/index.html)
 
