@@ -1,4 +1,4 @@
-Welcome to the wiki!
+# Welcome to the wiki!
 
 This might be a projects wiki... maybe
 
@@ -9,6 +9,6 @@ This might be a projects wiki... maybe
 
 [AdgaurdHome](https://github.com/drivenbymetal/drivenbymetal.github.io/wiki/AdgaurdHome)
 
-[Pi-Hole]()
+[Pi-Hole](https://github.com/drivenbymetal/drivenbymetal.github.io/wiki/Pi%E2%80%90hole)
 
 [Proxmox](https://github.com/drivenbymetal/drivenbymetal.github.io/wiki/Proxmox)
